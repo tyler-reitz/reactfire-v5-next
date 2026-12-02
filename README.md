@@ -2,7 +2,7 @@
 
 A minimal Next.js 16 app that renders Firestore data on the server, then hands it to a live listener in the browser, using the v5-slim ReactFire prototype. It runs entirely against the Firebase emulators.
 
-Next 16.3.1 with `cacheComponents: true`, React 19.3.1, firebase 12.19.0. ReactFire is installed from `reactfire-slim-keyed.tgz`, a build of the v5-slim prototype plus the hook state fix described below.
+Next 16.3.1 with `cacheComponents: true`, React 19.3.1, firebase 12.19.0. ReactFire is installed from `reactfire-slim-keyed.tgz`, a build of the v5-slim prototype plus the hook state fix described below ([source diff](https://github.com/FirebaseExtended/reactfire/compare/v5-slim-prototype...tyler-reitz:reactfire:spike/v5-slim-stale-frame)).
 
 ## Run it
 
