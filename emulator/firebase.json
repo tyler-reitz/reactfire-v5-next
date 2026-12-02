@@ -1,0 +1,10 @@
+{
+  "emulators": {
+    "auth": { "port": 9689 },
+    "firestore": { "port": 8686, "websocketPort": 9650 },
+    "ui": { "enabled": false },
+    "hub": { "port": 5010 },
+    "logging": { "port": 5110 }
+  },
+  "firestore": { "rules": "firestore.rules" }
+}
